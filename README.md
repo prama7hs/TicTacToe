@@ -13,27 +13,7 @@ Two players (X and O) take turns until one wins or the board results in a draw. 
 
 🔁 Reset / restart the game anytime
 
-🎭 Smooth animations when:
-
-a player wins
-
-it’s a draw
-
-UI elements resize or fade
-
-📱 Screenshots 
-<img src="Screenshots/img1.png" width="250">
-<img src="Screenshots/img2.png" width="250">
-<img src="Screenshots/img3.png" width="250">
-
-
-🧱 Project Structure
-TicTacToe/
-│
-├── ContentView.swift       // UI (View Layer)
-├── TicTacToeLogic.swift    // Game Logic (Model Layer)
-├── Assets.xcassets
-└── TicTacToeApp.swift
+🎭 Smooth animations
 
 
 🧩 Core Game Logic
@@ -50,6 +30,16 @@ Board update flow:
 The game ends when:
 
 There is a winner || It's a draw.
+
+
+📱 Screenshots 
+
+<img src="TicTacToe/Screenshots/img1.png" width="150">
+<img src="TicTacToe/Screenshots/img2.png" width="150">
+<img src="TicTacToe/Screenshots/img3.png" width="150">
+
+
+
 
 🛠 Requirements
 
